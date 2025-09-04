@@ -1,0 +1,137 @@
+{
+  "fecha_analisis": "2025-09-04T11:56:43.848145",
+  "total_registros": 1758,
+  "mejor_numero_encontrado": "05193",
+  "mejor_beneficio_neto": 28626.0,
+  "top_5_mas_dinero": [
+    {
+      "numero": "05193",
+      "beneficio_neto": 28626.0,
+      "score_frecuencia": 1.0,
+      "score_combinado": 20038.499999999996
+    },
+    {
+      "numero": "65193",
+      "beneficio_neto": 28626.0,
+      "score_frecuencia": 1.0,
+      "score_combinado": 20038.499999999996
+    },
+    {
+      "numero": "41288",
+      "beneficio_neto": 27471.0,
+      "score_frecuencia": 1.0,
+      "score_combinado": 19229.999999999996
+    },
+    {
+      "numero": "06083",
+      "beneficio_neto": 26232.0,
+      "score_frecuencia": 1.0,
+      "score_combinado": 18362.699999999997
+    },
+    {
+      "numero": "11832",
+      "beneficio_neto": 25911.0,
+      "score_frecuencia": 1.0,
+      "score_combinado": 18137.999999999996
+    }
+  ],
+  "top_5_mas_frecuentes": [
+    {
+      "numero": "06083",
+      "beneficio_neto": 26232.0,
+      "score_frecuencia": 1.0
+    },
+    {
+      "numero": "11832",
+      "beneficio_neto": 25911.0,
+      "score_frecuencia": 1.0
+    },
+    {
+      "numero": "41283",
+      "beneficio_neto": 1572.0,
+      "score_frecuencia": 1.0
+    },
+    {
+      "numero": "20278",
+      "beneficio_neto": 25680.0,
+      "score_frecuencia": 1.0
+    },
+    {
+      "numero": "41288",
+      "beneficio_neto": 27471.0,
+      "score_frecuencia": 1.0
+    }
+  ],
+  "estadisticas_digitos": {
+    "0": {
+      "0": 350,
+      "3": 171,
+      "2": 163,
+      "4": 163,
+      "9": 163,
+      "7": 162,
+      "8": 161,
+      "6": 154,
+      "1": 145,
+      "5": 126
+    },
+    "1": {
+      "4": 187,
+      "5": 185,
+      "3": 183,
+      "0": 182,
+      "9": 179,
+      "6": 178,
+      "8": 176,
+      "1": 171,
+      "2": 169,
+      "7": 148
+    },
+    "2": {
+      "9": 208,
+      "0": 182,
+      "8": 182,
+      "1": 181,
+      "2": 175,
+      "5": 175,
+      "3": 167,
+      "4": 166,
+      "7": 162,
+      "6": 160
+    },
+    "3": {
+      "8": 195,
+      "4": 187,
+      "6": 185,
+      "1": 184,
+      "9": 180,
+      "5": 171,
+      "0": 168,
+      "2": 167,
+      "7": 164,
+      "3": 157
+    },
+    "4": {
+      "8": 202,
+      "2": 201,
+      "7": 200,
+      "9": 192,
+      "1": 191,
+      "5": 190,
+      "3": 190,
+      "4": 186,
+      "6": 180,
+      "0": 26
+    }
+  },
+  "resumen_optimizacion": {
+    "total_trials": 1000,
+    "estrategias_utilizadas": [
+      "aleatoria",
+      "frecuente",
+      "patron"
+    ],
+    "metodo_optimizacion": "TPE Sampler de Optuna - Optimización por Beneficio Neto",
+    "estrategia_compra": "Estrategia híbrida: 5 números calientes (70%) + 5 números fríos (30%)"
+  }
+}

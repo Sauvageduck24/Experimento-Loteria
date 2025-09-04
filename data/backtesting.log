@@ -1,0 +1,61 @@
+2025-09-02 10:57:54,841 - INFO - Datos cargados: 1758 registros, 29 columnas
+2025-09-02 10:57:54,841 - INFO - Estrategia 'Termina en 0' definida
+2025-09-02 10:57:54,841 - INFO - Estrategia 'Números Pares' definida
+2025-09-02 10:57:54,841 - INFO - Estrategia 'Suma > 20' definida
+2025-09-02 10:57:54,841 - INFO - Estrategia 'Meses Pares' definida
+2025-09-02 10:57:54,841 - INFO - Estrategia 'Contiene 7' definida
+2025-09-02 10:57:54,841 - INFO - Simulando estrategia: Termina en 0
+2025-09-02 10:57:54,911 - INFO - Simulación completada para 'Termina en 0': ROI = 3001250.00%
+2025-09-02 10:57:54,914 - INFO - Iniciando simulación de Monte Carlo para 'Termina en 0' (500 simulaciones)
+2025-09-02 10:58:20,333 - INFO - Datos cargados: 1758 registros, 29 columnas
+2025-09-02 10:58:20,349 - INFO - Estrategia 'Termina en 0' definida
+2025-09-02 10:58:20,349 - INFO - Estrategia 'Números Pares' definida
+2025-09-02 10:58:20,349 - INFO - Estrategia 'Suma > 20' definida
+2025-09-02 10:58:20,349 - INFO - Estrategia 'Meses Pares' definida
+2025-09-02 10:58:20,350 - INFO - Estrategia 'Contiene 7' definida
+2025-09-02 10:58:20,351 - INFO - Simulando estrategia: Termina en 0
+2025-09-02 10:58:20,413 - INFO - Simulación completada para 'Termina en 0': ROI = 3001250.00%
+2025-09-02 10:58:20,413 - INFO - Iniciando simulación de Monte Carlo para 'Termina en 0' (5 simulaciones)
+2025-09-02 10:58:20,714 - INFO - Monte Carlo completado: ROI promedio = 3001250.00%
+2025-09-02 10:58:21,910 - INFO - Gráficas generadas para estrategia 'Termina en 0'
+2025-09-02 10:58:21,910 - INFO - Simulando estrategia: Números Pares
+2025-09-02 10:58:22,019 - INFO - Simulación completada para 'Números Pares': ROI = 3013086.92%
+2025-09-02 10:58:22,019 - INFO - Iniciando simulación de Monte Carlo para 'Números Pares' (5 simulaciones)
+2025-09-02 10:58:22,505 - INFO - Monte Carlo completado: ROI promedio = 3013086.92%
+2025-09-02 10:58:23,567 - INFO - Gráficas generadas para estrategia 'Números Pares'
+2025-09-02 10:58:23,567 - INFO - Simulando estrategia: Suma > 20
+2025-09-02 10:58:23,707 - INFO - Simulación completada para 'Suma > 20': ROI = 3009617.28%
+2025-09-02 10:58:23,707 - INFO - Iniciando simulación de Monte Carlo para 'Suma > 20' (5 simulaciones)
+2025-09-02 10:58:24,385 - INFO - Monte Carlo completado: ROI promedio = 3010609.93%
+2025-09-02 10:59:39,239 - INFO - Datos cargados: 1758 registros, 29 columnas
+2025-09-02 10:59:39,240 - INFO - Estrategia 'Termina en 0' definida
+2025-09-02 10:59:39,240 - INFO - Estrategia 'Números Pares' definida
+2025-09-02 10:59:39,241 - INFO - Estrategia 'Suma > 20' definida
+2025-09-02 10:59:39,241 - INFO - Estrategia 'Meses Pares' definida
+2025-09-02 10:59:39,241 - INFO - Estrategia 'Contiene 7' definida
+2025-09-02 10:59:39,241 - INFO - Simulando estrategia: Termina en 0
+2025-09-02 10:59:39,314 - INFO - Simulación completada para 'Termina en 0': ROI = 3001250.00%
+2025-09-02 10:59:39,316 - INFO - Iniciando simulación de Monte Carlo para 'Termina en 0' (5 simulaciones)
+2025-09-02 10:59:39,655 - INFO - Monte Carlo completado: ROI promedio = 3001250.00%
+2025-09-02 10:59:41,119 - INFO - Gráficas generadas para estrategia 'Termina en 0'
+2025-09-02 10:59:41,119 - INFO - Simulando estrategia: Números Pares
+2025-09-02 10:59:41,242 - INFO - Simulación completada para 'Números Pares': ROI = 3013086.92%
+2025-09-02 10:59:41,244 - INFO - Iniciando simulación de Monte Carlo para 'Números Pares' (5 simulaciones)
+2025-09-02 10:59:41,779 - INFO - Monte Carlo completado: ROI promedio = 3013086.92%
+2025-09-02 10:59:43,034 - INFO - Gráficas generadas para estrategia 'Números Pares'
+2025-09-02 10:59:43,036 - INFO - Simulando estrategia: Suma > 20
+2025-09-02 10:59:43,169 - INFO - Simulación completada para 'Suma > 20': ROI = 3009617.28%
+2025-09-02 10:59:43,177 - INFO - Iniciando simulación de Monte Carlo para 'Suma > 20' (5 simulaciones)
+2025-09-02 10:59:43,871 - INFO - Monte Carlo completado: ROI promedio = 3010609.93%
+2025-09-02 10:59:44,987 - INFO - Gráficas generadas para estrategia 'Suma > 20'
+2025-09-02 10:59:44,987 - INFO - Simulando estrategia: Meses Pares
+2025-09-02 10:59:45,098 - INFO - Simulación completada para 'Meses Pares': ROI = 3007446.64%
+2025-09-02 10:59:45,098 - INFO - Iniciando simulación de Monte Carlo para 'Meses Pares' (5 simulaciones)
+2025-09-02 10:59:45,638 - INFO - Monte Carlo completado: ROI promedio = 3009534.80%
+2025-09-02 10:59:46,803 - INFO - Gráficas generadas para estrategia 'Meses Pares'
+2025-09-02 10:59:46,803 - INFO - Simulando estrategia: Contiene 7
+2025-09-02 10:59:46,908 - INFO - Simulación completada para 'Contiene 7': ROI = 3006686.44%
+2025-09-02 10:59:46,908 - INFO - Iniciando simulación de Monte Carlo para 'Contiene 7' (5 simulaciones)
+2025-09-02 10:59:47,375 - INFO - Monte Carlo completado: ROI promedio = 3008071.72%
+2025-09-02 10:59:48,577 - INFO - Gráficas generadas para estrategia 'Contiene 7'
+2025-09-02 10:59:49,192 - INFO - Comparación de estrategias generada

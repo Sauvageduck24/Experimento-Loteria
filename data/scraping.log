@@ -1,0 +1,213 @@
+2025-09-02 10:26:38,693 - INFO - Iniciando extracción desde 2007 hasta 2025, tipo: Jueves
+2025-09-02 10:26:38,694 - INFO - Obteniendo página de búsqueda...
+2025-09-02 10:26:39,216 - INFO - Página obtenida. Título: www.loteria.es
+2025-09-02 10:26:39,217 - INFO - Formulario encontrado
+2025-09-02 10:26:39,218 - INFO - Campo encontrado: desde_mes =  (tipo: text)
+2025-09-02 10:26:39,218 - INFO - Campo encontrado: desde_temporada =  (tipo: text)
+2025-09-02 10:26:39,218 - INFO - Campo encontrado: hasta_mes =  (tipo: text)
+2025-09-02 10:26:39,218 - INFO - Campo encontrado: hasta_temporada =  (tipo: text)
+2025-09-02 10:26:39,218 - INFO - Campo encontrado: tipo_sorteo =  (tipo: text)
+2025-09-02 10:26:39,218 - INFO - Datos del formulario a enviar: {'desde_mes': '', 'desde_temporada': '2007', 'hasta_mes': '', 'hasta_temporada': '2025', 'tipo_sorteo': 'J'}
+2025-09-02 10:26:39,219 - INFO - Enviando formulario de búsqueda...
+2025-09-02 10:26:40,508 - INFO - Respuesta del formulario obtenida. Título: www.loteria.es
+2025-09-02 10:26:40,524 - INFO - Encontradas 2 tablas en la página
+2025-09-02 10:26:40,525 - INFO - Procesando tabla 1
+2025-09-02 10:26:40,525 - INFO - Tabla 1: 1 filas encontradas
+2025-09-02 10:26:40,526 - INFO - Procesando tabla 2
+2025-09-02 10:26:40,542 - INFO - Tabla 2: 1759 filas encontradas
+2025-09-02 10:26:40,542 - INFO - Saltando fila de encabezado en tabla 2
+2025-09-02 10:26:40,544 - INFO - Extraído: 12/07/2025 - 33
+2025-09-02 10:26:40,550 - INFO - Extraído: 07/11/2024 - 961
+2025-09-02 10:26:40,554 - INFO - Extraído: 06/06/2024 - 346
+2025-09-02 10:26:40,563 - INFO - Extraído: 24/11/2022 - 575
+2025-09-02 10:26:40,563 - INFO - Extraído: 05/11/2022 - 787
+2025-09-02 10:26:40,573 - INFO - Extraído: 09/12/2021 - 162
+2025-09-02 10:26:40,576 - INFO - Extraído: 09/09/2021 - 694
+2025-09-02 10:26:40,577 - INFO - Extraído: 29/05/2021 - 269
+2025-09-02 10:26:40,581 - INFO - Extraído: 17/12/2020 - 677
+2025-09-02 10:26:40,590 - INFO - Extraído: 15/11/2018 - 117
+2025-09-02 10:26:40,597 - INFO - Extraído: 21/04/2018 - 975
+2025-09-02 10:26:40,599 - INFO - Extraído: 21/12/2017 - 733
+2025-09-02 10:26:40,615 - INFO - Extraído: 12/03/2016 - 687
+2025-09-02 10:26:40,627 - INFO - Extraído: 13/09/2014 - 479
+2025-09-02 10:26:40,630 - INFO - Extraído: 10/05/2014 - 452
+2025-09-02 10:26:40,635 - INFO - Extraído: 05/09/2013 - 207
+2025-09-02 10:26:40,645 - INFO - Extraído: 28/06/2012 - 899
+2025-09-02 10:26:40,648 - INFO - Extraído: 01/03/2012 - 46
+2025-09-02 10:26:40,648 - INFO - Extraído: 25/02/2012 - 4
+2025-09-02 10:26:40,653 - INFO - Extraído: 15/09/2011 - 488
+2025-09-02 10:26:40,655 - INFO - Extraído: 03/03/2011 - 780
+2025-09-02 10:26:40,676 - INFO - Extraído: 08/11/2008 - 952
+2025-09-02 10:26:40,681 - INFO - Extraído: 31/01/2008 - 684
+2025-09-02 10:26:40,688 - INFO - Extraído: 22/02/2007 - 741
+2025-09-02 10:26:40,695 - INFO - Extracción completada. Total de registros: 24
+2025-09-02 10:26:40,695 - INFO - Datos guardados en data\datos_loteria_raw.json
+2025-09-02 10:26:40,702 - INFO - Datos guardados en data\datos_loteria_raw.csv
+2025-09-02 10:46:20,953 - INFO - Iniciando extracción desde 2007 hasta 2025, tipo: Jueves
+2025-09-02 10:46:20,953 - INFO - Obteniendo página de búsqueda...
+2025-09-02 10:46:21,550 - INFO - Página obtenida. Título: www.loteria.es
+2025-09-02 10:46:21,550 - INFO - Formulario encontrado
+2025-09-02 10:46:21,566 - INFO - Campo encontrado: desde_mes =  (tipo: text)
+2025-09-02 10:46:21,566 - INFO - Campo encontrado: desde_temporada =  (tipo: text)
+2025-09-02 10:46:21,566 - INFO - Campo encontrado: hasta_mes =  (tipo: text)
+2025-09-02 10:46:21,566 - INFO - Campo encontrado: hasta_temporada =  (tipo: text)
+2025-09-02 10:46:21,566 - INFO - Campo encontrado: tipo_sorteo =  (tipo: text)
+2025-09-02 10:46:21,566 - INFO - Datos del formulario a enviar: {'desde_mes': '', 'desde_temporada': '2007', 'hasta_mes': '', 'hasta_temporada': '2025', 'tipo_sorteo': 'J'}
+2025-09-02 10:46:21,566 - INFO - Enviando formulario de búsqueda...
+2025-09-02 10:46:22,763 - INFO - Respuesta del formulario obtenida. Título: www.loteria.es
+2025-09-02 10:46:22,785 - INFO - Encontradas 2 tablas en la página
+2025-09-02 10:46:22,786 - INFO - Procesando tabla 1
+2025-09-02 10:46:22,786 - INFO - Tabla 1: 1 filas encontradas
+2025-09-02 10:46:22,786 - INFO - Procesando tabla 2
+2025-09-02 10:46:22,802 - INFO - Tabla 2: 1759 filas encontradas
+2025-09-02 10:46:22,803 - INFO - Saltando fila de encabezado en tabla 2
+2025-09-02 10:46:22,805 - INFO - Extraído: 12/07/2025 - 33
+2025-09-02 10:46:22,810 - INFO - Extraído: 07/11/2024 - 961
+2025-09-02 10:46:22,813 - INFO - Extraído: 06/06/2024 - 346
+2025-09-02 10:46:22,824 - INFO - Extraído: 24/11/2022 - 575
+2025-09-02 10:46:22,825 - INFO - Extraído: 05/11/2022 - 787
+2025-09-02 10:46:22,832 - INFO - Extraído: 09/12/2021 - 162
+2025-09-02 10:46:22,835 - INFO - Extraído: 09/09/2021 - 694
+2025-09-02 10:46:22,837 - INFO - Extraído: 29/05/2021 - 269
+2025-09-02 10:46:22,841 - INFO - Extraído: 17/12/2020 - 677
+2025-09-02 10:46:22,851 - INFO - Extraído: 15/11/2018 - 117
+2025-09-02 10:46:22,855 - INFO - Extraído: 21/04/2018 - 975
+2025-09-02 10:46:22,858 - INFO - Extraído: 21/12/2017 - 733
+2025-09-02 10:46:22,873 - INFO - Extraído: 12/03/2016 - 687
+2025-09-02 10:46:22,885 - INFO - Extraído: 13/09/2014 - 479
+2025-09-02 10:46:22,888 - INFO - Extraído: 10/05/2014 - 452
+2025-09-02 10:46:22,895 - INFO - Extraído: 05/09/2013 - 207
+2025-09-02 10:46:22,905 - INFO - Extraído: 28/06/2012 - 899
+2025-09-02 10:46:22,908 - INFO - Extraído: 01/03/2012 - 46
+2025-09-02 10:46:22,908 - INFO - Extraído: 25/02/2012 - 4
+2025-09-02 10:46:22,912 - INFO - Extraído: 15/09/2011 - 488
+2025-09-02 10:46:22,917 - INFO - Extraído: 03/03/2011 - 780
+2025-09-02 10:46:22,936 - INFO - Extraído: 08/11/2008 - 952
+2025-09-02 10:46:22,942 - INFO - Extraído: 31/01/2008 - 684
+2025-09-02 10:46:22,950 - INFO - Extraído: 22/02/2007 - 741
+2025-09-02 10:46:22,952 - INFO - Extracción completada. Total de registros: 24
+2025-09-02 10:46:22,953 - INFO - Datos guardados en data\datos_loteria_raw.json
+2025-09-02 10:46:22,958 - INFO - Datos guardados en data\datos_loteria_raw.csv
+2025-09-02 10:50:35,544 - INFO - Iniciando extracción desde 2007 hasta 2025, tipo: Jueves, detalles: False
+2025-09-02 10:50:35,545 - INFO - Obteniendo página de búsqueda...
+2025-09-02 10:50:36,076 - INFO - Página obtenida. Título: www.loteria.es
+2025-09-02 10:50:36,077 - INFO - Formulario encontrado
+2025-09-02 10:50:36,077 - INFO - Campo encontrado: desde_mes =  (tipo: text)
+2025-09-02 10:50:36,078 - INFO - Campo encontrado: desde_temporada =  (tipo: text)
+2025-09-02 10:50:36,078 - INFO - Campo encontrado: hasta_mes =  (tipo: text)
+2025-09-02 10:50:36,078 - INFO - Campo encontrado: hasta_temporada =  (tipo: text)
+2025-09-02 10:50:36,078 - INFO - Campo encontrado: tipo_sorteo =  (tipo: text)
+2025-09-02 10:50:36,078 - INFO - Datos del formulario a enviar: {'desde_mes': '', 'desde_temporada': '2007', 'hasta_mes': '', 'hasta_temporada': '2025', 'tipo_sorteo': 'J'}
+2025-09-02 10:50:36,078 - INFO - Enviando formulario de búsqueda...
+2025-09-02 10:50:37,322 - INFO - Respuesta del formulario obtenida. Título: www.loteria.es
+2025-09-02 10:50:37,352 - INFO - Encontradas 2 tablas en la página
+2025-09-02 10:50:37,353 - INFO - Procesando tabla 1
+2025-09-02 10:50:37,353 - INFO - Tabla 1: 1 filas encontradas
+2025-09-02 10:50:37,353 - INFO - Fila 1 rechazada: fecha='Desde:2007200820092010201120122013201420152016201720182019202020212022202320242025', premio='Hasta:2007200820092010201120122013201420152016201720182019202020212022202320242025', dia=''
+2025-09-02 10:50:37,354 - INFO - Procesando tabla 2
+2025-09-02 10:50:37,373 - INFO - Tabla 2: 1759 filas encontradas
+2025-09-02 10:50:37,373 - INFO - === DEBUG: Analizando estructura de la tabla principal ===
+2025-09-02 10:50:37,373 - INFO - Fila 0: 8 celdas - ['Fecha', 'Día', '1º Premio', 'Fracción', 'Serie', '2º Premio', 'Reintegros', '']
+2025-09-02 10:50:37,374 - INFO - Fila 1: 8 celdas - ['30/08/2025', 'Jueves', '23.999', '', '', '91.842', '5 - 7 - 9', '']
+2025-09-02 10:50:37,374 - INFO - Fila 2: 8 celdas - ['28/08/2025', 'Jueves', '31.757', '', '', '48.082', '5 - 6 - 7', '']
+2025-09-02 10:50:37,374 - INFO - Fila 3: 8 celdas - ['23/08/2025', 'Jueves', '33.585', '', '', '65.927', '4 - 5 - 9', '']
+2025-09-02 10:50:37,375 - INFO - Fila 4: 8 celdas - ['21/08/2025', 'Jueves', '43.920', '', '', '12.131', '0 - 1 - 9', '']
+2025-09-02 10:50:37,375 - INFO - === FIN DEBUG ===
+2025-09-02 10:50:37,375 - INFO - Saltando fila de encabezado en tabla 2
+2025-09-02 10:50:37,376 - INFO - Fila 2 rechazada: fecha='30/08/2025', premio='23.999', dia='Jueves'
+2025-09-02 10:50:37,377 - INFO - Fila 3 rechazada: fecha='28/08/2025', premio='31.757', dia='Jueves'
+2025-09-02 10:50:37,377 - INFO - Fila 4 rechazada: fecha='23/08/2025', premio='33.585', dia='Jueves'
+2025-09-02 10:50:37,377 - INFO - Fila 5 rechazada: fecha='21/08/2025', premio='43.920', dia='Jueves'
+2025-09-02 10:50:37,377 - INFO - Fila 6 rechazada: fecha='16/08/2025', premio='5.958', dia='Jueves'
+2025-09-02 10:50:37,377 - INFO - Fila 7 rechazada: fecha='14/08/2025', premio='25.044', dia='Jueves'
+2025-09-02 10:50:37,377 - INFO - Fila 8 rechazada: fecha='09/08/2025', premio='73.922', dia='Jueves'
+2025-09-02 10:50:37,377 - INFO - Fila 9 rechazada: fecha='07/08/2025', premio='18.698', dia='Jueves'
+2025-09-02 10:50:37,503 - INFO - Procesamiento completado: 1760 filas procesadas, 24 registros válidos extraídos
+2025-09-02 10:50:37,504 - INFO - Extracción completada. Total de registros: 24
+2025-09-02 10:50:37,505 - INFO - Datos guardados en data\datos_loteria_raw.json
+2025-09-02 10:50:37,509 - INFO - Datos guardados en data\datos_loteria_raw.csv
+2025-09-02 10:50:53,378 - INFO - Iniciando extracción desde 2007 hasta 2025, tipo: Jueves, detalles: False
+2025-09-02 10:50:53,378 - INFO - Obteniendo página de búsqueda...
+2025-09-02 10:50:53,864 - INFO - Página obtenida. Título: www.loteria.es
+2025-09-02 10:50:53,864 - INFO - Formulario encontrado
+2025-09-02 10:50:53,864 - INFO - Campo encontrado: desde_mes =  (tipo: text)
+2025-09-02 10:50:53,864 - INFO - Campo encontrado: desde_temporada =  (tipo: text)
+2025-09-02 10:50:53,864 - INFO - Campo encontrado: hasta_mes =  (tipo: text)
+2025-09-02 10:50:53,864 - INFO - Campo encontrado: hasta_temporada =  (tipo: text)
+2025-09-02 10:50:53,864 - INFO - Campo encontrado: tipo_sorteo =  (tipo: text)
+2025-09-02 10:50:53,864 - INFO - Datos del formulario a enviar: {'desde_mes': '', 'desde_temporada': '2007', 'hasta_mes': '', 'hasta_temporada': '2025', 'tipo_sorteo': 'J'}
+2025-09-02 10:50:53,864 - INFO - Enviando formulario de búsqueda...
+2025-09-02 10:50:55,056 - INFO - Respuesta del formulario obtenida. Título: www.loteria.es
+2025-09-02 10:50:55,068 - INFO - Encontradas 2 tablas en la página
+2025-09-02 10:50:55,068 - INFO - Procesando tabla 1
+2025-09-02 10:50:55,068 - INFO - Tabla 1: 1 filas encontradas
+2025-09-02 10:50:55,071 - INFO - Fila 1 rechazada: fecha='Desde:2007200820092010201120122013201420152016201720182019202020212022202320242025', premio='Hasta:2007200820092010201120122013201420152016201720182019202020212022202320242025', dia=''
+2025-09-02 10:50:55,071 - INFO - Procesando tabla 2
+2025-09-02 10:50:55,086 - INFO - Tabla 2: 1759 filas encontradas
+2025-09-02 10:50:55,086 - INFO - === DEBUG: Analizando estructura de la tabla principal ===
+2025-09-02 10:50:55,087 - INFO - Fila 0: 8 celdas - ['Fecha', 'Día', '1º Premio', 'Fracción', 'Serie', '2º Premio', 'Reintegros', '']
+2025-09-02 10:50:55,088 - INFO - Fila 1: 8 celdas - ['30/08/2025', 'Jueves', '23.999', '', '', '91.842', '5 - 7 - 9', '']
+2025-09-02 10:50:55,088 - INFO - Fila 2: 8 celdas - ['28/08/2025', 'Jueves', '31.757', '', '', '48.082', '5 - 6 - 7', '']
+2025-09-02 10:50:55,089 - INFO - Fila 3: 8 celdas - ['23/08/2025', 'Jueves', '33.585', '', '', '65.927', '4 - 5 - 9', '']
+2025-09-02 10:50:55,089 - INFO - Fila 4: 8 celdas - ['21/08/2025', 'Jueves', '43.920', '', '', '12.131', '0 - 1 - 9', '']
+2025-09-02 10:50:55,090 - INFO - === FIN DEBUG ===
+2025-09-02 10:50:55,090 - INFO - Saltando fila de encabezado en tabla 2
+2025-09-02 10:50:55,090 - INFO - Fila 2 rechazada: fecha='30/08/2025', premio='23.999', dia='Jueves'
+2025-09-02 10:50:55,091 - INFO - Fila 3 rechazada: fecha='28/08/2025', premio='31.757', dia='Jueves'
+2025-09-02 10:50:55,091 - INFO - Fila 4 rechazada: fecha='23/08/2025', premio='33.585', dia='Jueves'
+2025-09-02 10:50:55,091 - INFO - Fila 5 rechazada: fecha='21/08/2025', premio='43.920', dia='Jueves'
+2025-09-02 10:50:55,091 - INFO - Fila 6 rechazada: fecha='16/08/2025', premio='5.958', dia='Jueves'
+2025-09-02 10:50:55,091 - INFO - Fila 7 rechazada: fecha='14/08/2025', premio='25.044', dia='Jueves'
+2025-09-02 10:50:55,091 - INFO - Fila 8 rechazada: fecha='09/08/2025', premio='73.922', dia='Jueves'
+2025-09-02 10:50:55,091 - INFO - Fila 9 rechazada: fecha='07/08/2025', premio='18.698', dia='Jueves'
+2025-09-02 10:50:55,213 - INFO - Procesamiento completado: 1760 filas procesadas, 24 registros válidos extraídos
+2025-09-02 10:50:55,213 - INFO - Extracción completada. Total de registros: 24
+2025-09-02 10:50:55,213 - INFO - Datos guardados en data\datos_loteria_raw.json
+2025-09-02 10:50:55,218 - INFO - Datos guardados en data\datos_loteria_raw.csv
+2025-09-02 10:51:39,061 - INFO - Iniciando extracción desde 2007 hasta 2025, tipo: Jueves, detalles: False
+2025-09-02 10:51:39,061 - INFO - Obteniendo página de búsqueda...
+2025-09-02 10:51:39,543 - INFO - Página obtenida. Título: www.loteria.es
+2025-09-02 10:51:39,553 - INFO - Formulario encontrado
+2025-09-02 10:51:39,554 - INFO - Campo encontrado: desde_mes =  (tipo: text)
+2025-09-02 10:51:39,554 - INFO - Campo encontrado: desde_temporada =  (tipo: text)
+2025-09-02 10:51:39,555 - INFO - Campo encontrado: hasta_mes =  (tipo: text)
+2025-09-02 10:51:39,555 - INFO - Campo encontrado: hasta_temporada =  (tipo: text)
+2025-09-02 10:51:39,556 - INFO - Campo encontrado: tipo_sorteo =  (tipo: text)
+2025-09-02 10:51:39,556 - INFO - Datos del formulario a enviar: {'desde_mes': '', 'desde_temporada': '2007', 'hasta_mes': '', 'hasta_temporada': '2025', 'tipo_sorteo': 'J'}
+2025-09-02 10:51:39,556 - INFO - Enviando formulario de búsqueda...
+2025-09-02 10:51:40,828 - INFO - Respuesta del formulario obtenida. Título: www.loteria.es
+2025-09-02 10:51:40,847 - INFO - Encontradas 2 tablas en la página
+2025-09-02 10:51:40,848 - INFO - Procesando tabla 1
+2025-09-02 10:51:40,848 - INFO - Tabla 1: 1 filas encontradas
+2025-09-02 10:51:40,849 - INFO - Fila 1 rechazada: fecha='Desde:2007200820092010201120122013201420152016201720182019202020212022202320242025', premio='Hasta:2007200820092010201120122013201420152016201720182019202020212022202320242025', dia=''
+2025-09-02 10:51:40,849 - INFO - Procesando tabla 2
+2025-09-02 10:51:40,866 - INFO - Tabla 2: 1759 filas encontradas
+2025-09-02 10:51:40,868 - INFO - === DEBUG: Analizando estructura de la tabla principal ===
+2025-09-02 10:51:40,869 - INFO - Fila 0: 8 celdas - ['Fecha', 'Día', '1º Premio', 'Fracción', 'Serie', '2º Premio', 'Reintegros', '']
+2025-09-02 10:51:40,869 - INFO - Fila 1: 8 celdas - ['30/08/2025', 'Jueves', '23.999', '', '', '91.842', '5 - 7 - 9', '']
+2025-09-02 10:51:40,870 - INFO - Fila 2: 8 celdas - ['28/08/2025', 'Jueves', '31.757', '', '', '48.082', '5 - 6 - 7', '']
+2025-09-02 10:51:40,870 - INFO - Fila 3: 8 celdas - ['23/08/2025', 'Jueves', '33.585', '', '', '65.927', '4 - 5 - 9', '']
+2025-09-02 10:51:40,871 - INFO - Fila 4: 8 celdas - ['21/08/2025', 'Jueves', '43.920', '', '', '12.131', '0 - 1 - 9', '']
+2025-09-02 10:51:40,871 - INFO - === FIN DEBUG ===
+2025-09-02 10:51:40,871 - INFO - Saltando fila de encabezado en tabla 2
+2025-09-02 10:51:40,880 - INFO - Progreso: 100 registros extraídos...
+2025-09-02 10:51:40,890 - INFO - Progreso: 200 registros extraídos...
+2025-09-02 10:51:40,899 - INFO - Progreso: 300 registros extraídos...
+2025-09-02 10:51:40,909 - INFO - Progreso: 400 registros extraídos...
+2025-09-02 10:51:40,919 - INFO - Progreso: 500 registros extraídos...
+2025-09-02 10:51:40,929 - INFO - Progreso: 600 registros extraídos...
+2025-09-02 10:51:40,938 - INFO - Progreso: 700 registros extraídos...
+2025-09-02 10:51:40,946 - INFO - Progreso: 800 registros extraídos...
+2025-09-02 10:51:40,958 - INFO - Progreso: 900 registros extraídos...
+2025-09-02 10:51:40,964 - INFO - Progreso: 1000 registros extraídos...
+2025-09-02 10:51:40,975 - INFO - Progreso: 1100 registros extraídos...
+2025-09-02 10:51:40,984 - INFO - Progreso: 1200 registros extraídos...
+2025-09-02 10:51:40,996 - INFO - Progreso: 1300 registros extraídos...
+2025-09-02 10:51:41,006 - INFO - Progreso: 1400 registros extraídos...
+2025-09-02 10:51:41,016 - INFO - Progreso: 1500 registros extraídos...
+2025-09-02 10:51:41,025 - INFO - Progreso: 1600 registros extraídos...
+2025-09-02 10:51:41,035 - INFO - Progreso: 1700 registros extraídos...
+2025-09-02 10:51:41,042 - INFO - Procesamiento completado: 1760 filas procesadas, 1758 registros válidos extraídos
+2025-09-02 10:51:41,043 - INFO - Extracción completada. Total de registros: 1758
+2025-09-02 10:51:41,065 - INFO - Datos guardados en data\datos_loteria_raw.json
+2025-09-02 10:51:41,077 - INFO - Datos guardados en data\datos_loteria_raw.csv

@@ -1,0 +1,33 @@
+2025-09-02 10:52:24,573 - INFO - Iniciando proceso de limpieza de datos
+2025-09-02 10:52:24,590 - INFO - Datos cargados: 1758 registros, 8 columnas
+2025-09-02 10:52:24,618 - INFO - Fechas procesadas: 1758/1758 válidas
+2025-09-02 10:52:24,623 - INFO - Columna 'primer_premio' normalizada: 1758/1758 válidos
+2025-09-02 10:52:24,631 - INFO - Columna 'fraccion' normalizada: 876/1758 válidos
+2025-09-02 10:52:24,633 - INFO - Columna 'segundo_premio' normalizada: 1758/1758 válidos
+2025-09-02 10:52:24,697 - INFO - Columna 'serie' procesada correctamente
+2025-09-02 10:52:24,739 - INFO - Columna 'reintegros' procesada correctamente
+2025-09-02 10:52:24,755 - INFO - Estadísticas básicas del primer premio creadas
+2025-09-02 10:52:24,781 - INFO - primer_premio_normalizado: 1758/1758 válidos (100.0%)
+2025-09-02 10:52:24,781 - ERROR - Error en validación: 'primer_premio_normalizado_valido_valido'
+2025-09-02 10:52:24,782 - INFO - Proceso de limpieza completado
+2025-09-02 10:52:24,803 - INFO - Datos limpios guardados en data\datos_loteria_limpios.csv
+2025-09-02 10:52:24,810 - INFO - Resumen de datos generado en data\resumen_datos.json
+2025-09-02 10:54:03,818 - INFO - Iniciando proceso de limpieza de datos
+2025-09-02 10:54:03,818 - INFO - Datos cargados: 1758 registros, 8 columnas
+2025-09-02 10:54:03,835 - INFO - Fechas procesadas: 1758/1758 válidas
+2025-09-02 10:54:03,843 - INFO - Columna 'primer_premio' normalizada: 1758/1758 válidos
+2025-09-02 10:54:03,854 - INFO - Columna 'fraccion' normalizada: 876/1758 válidos
+2025-09-02 10:54:03,855 - INFO - Columna 'segundo_premio' normalizada: 1758/1758 válidos
+2025-09-02 10:54:03,931 - INFO - Columna 'serie' procesada correctamente
+2025-09-02 10:54:03,987 - INFO - Columna 'reintegros' procesada correctamente
+2025-09-02 10:54:03,987 - INFO - Estadísticas básicas del primer premio creadas
+2025-09-02 10:54:03,987 - INFO - primer_premio_normalizado: 1758/1758 válidos (100.0%)
+2025-09-02 10:54:03,987 - INFO - segundo_premio_normalizado: 1758/1758 válidos (100.0%)
+2025-09-02 10:54:03,987 - INFO - Fechas válidas: 1758/1758
+2025-09-02 10:54:03,987 - INFO - primer_premio: 1758/1758 no nulos (100.0%)
+2025-09-02 10:54:03,987 - INFO - segundo_premio: 1758/1758 no nulos (100.0%)
+2025-09-02 10:54:03,987 - INFO - fecha: 1758/1758 no nulos (100.0%)
+2025-09-02 10:54:04,002 - INFO - dia: 1743/1758 no nulos (99.1%)
+2025-09-02 10:54:04,003 - INFO - Proceso de limpieza completado
+2025-09-02 10:54:04,027 - INFO - Datos limpios guardados en data\datos_loteria_limpios.csv
+2025-09-02 10:54:04,030 - INFO - Resumen de datos generado en data\resumen_datos.json

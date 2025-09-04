@@ -1,0 +1,513 @@
+{
+  "fecha_analisis": "2025-09-02T10:57:18.208390",
+  "archivo_analizado": "data/datos_loteria_limpios.csv",
+  "resumen_ejecutivo": {
+    "total_registros": 1758,
+    "periodo_analisis": "2007-01-04 a 2025-08-30",
+    "hallazgos_principales": [
+      "El primer premio varía entre 00027 y 99988",
+      "El promedio del primer premio es 45240.21",
+      "No hay correlación significativa entre el año y el número del premio",
+      "En posición 1, el dígito más frecuente es 0",
+      "En posición 2, el dígito más frecuente es 4",
+      "En posición 3, el dígito más frecuente es 9",
+      "En posición 4, el dígito más frecuente es 8",
+      "En posición 5, el dígito más frecuente es 8"
+    ]
+  },
+  "analisis_detallado": {
+    "estadisticas_generales": {
+      "total_registros": 1758,
+      "periodo_analisis": "2007-01-04 a 2025-08-30",
+      "total_anos": 19,
+      "registros_por_ano": 92.52631578947368,
+      "primer_premio": {
+        "minimo": 27,
+        "maximo": 99988,
+        "promedio": 45240.21,
+        "mediana": 42929,
+        "desviacion_estandar": 30859.03
+      }
+    },
+    "estadisticas_por_ano": {
+      "2007": {
+        "primer_premio_numero_count": "100",
+        "primer_premio_numero_mean": 50895.9,
+        "primer_premio_numero_std": 32614.57,
+        "fecha_min": "2007-01-04 00:00:00",
+        "fecha_max": "2007-12-27 00:00:00"
+      },
+      "2008": {
+        "primer_premio_numero_count": "101",
+        "primer_premio_numero_mean": 43008.39,
+        "primer_premio_numero_std": 30746.56,
+        "fecha_min": "2008-01-03 00:00:00",
+        "fecha_max": "2008-12-25 00:00:00"
+      },
+      "2009": {
+        "primer_premio_numero_count": "102",
+        "primer_premio_numero_mean": 47267.47,
+        "primer_premio_numero_std": 29946.21,
+        "fecha_min": "2009-01-01 00:00:00",
+        "fecha_max": "2009-12-31 00:00:00"
+      },
+      "2010": {
+        "primer_premio_numero_count": "101",
+        "primer_premio_numero_mean": 45612.53,
+        "primer_premio_numero_std": 30827.5,
+        "fecha_min": "2010-01-07 00:00:00",
+        "fecha_max": "2010-12-30 00:00:00"
+      },
+      "2011": {
+        "primer_premio_numero_count": "102",
+        "primer_premio_numero_mean": 47199.24,
+        "primer_premio_numero_std": 31547.77,
+        "fecha_min": "2011-01-06 00:00:00",
+        "fecha_max": "2011-12-29 00:00:00"
+      },
+      "2012": {
+        "primer_premio_numero_count": "103",
+        "primer_premio_numero_mean": 48902.59,
+        "primer_premio_numero_std": 30862.69,
+        "fecha_min": "2012-01-05 00:00:00",
+        "fecha_max": "2012-12-27 00:00:00"
+      },
+      "2013": {
+        "primer_premio_numero_count": "102",
+        "primer_premio_numero_mean": 45442.84,
+        "primer_premio_numero_std": 30558.71,
+        "fecha_min": "2013-01-03 00:00:00",
+        "fecha_max": "2013-12-26 00:00:00"
+      },
+      "2014": {
+        "primer_premio_numero_count": "101",
+        "primer_premio_numero_mean": 41115.6,
+        "primer_premio_numero_std": 29386.87,
+        "fecha_min": "2014-01-02 00:00:00",
+        "fecha_max": "2014-12-25 00:00:00"
+      },
+      "2015": {
+        "primer_premio_numero_count": "102",
+        "primer_premio_numero_mean": 44657.6,
+        "primer_premio_numero_std": 31785.1,
+        "fecha_min": "2015-01-01 00:00:00",
+        "fecha_max": "2015-12-31 00:00:00"
+      },
+      "2016": {
+        "primer_premio_numero_count": "100",
+        "primer_premio_numero_mean": 41447.3,
+        "primer_premio_numero_std": 30496.46,
+        "fecha_min": "2016-01-07 00:00:00",
+        "fecha_max": "2016-12-22 00:00:00"
+      },
+      "2017": {
+        "primer_premio_numero_count": "101",
+        "primer_premio_numero_mean": 35353.99,
+        "primer_premio_numero_std": 28227.14,
+        "fecha_min": "2017-01-05 00:00:00",
+        "fecha_max": "2017-12-28 00:00:00"
+      },
+      "2018": {
+        "primer_premio_numero_count": "103",
+        "primer_premio_numero_mean": 44941.17,
+        "primer_premio_numero_std": 28839.99,
+        "fecha_min": "2018-01-04 00:00:00",
+        "fecha_max": "2018-12-27 00:00:00"
+      },
+      "2019": {
+        "primer_premio_numero_count": "54",
+        "primer_premio_numero_mean": 49389.96,
+        "primer_premio_numero_std": 31536.87,
+        "fecha_min": "2019-01-03 00:00:00",
+        "fecha_max": "2019-08-24 00:00:00"
+      },
+      "2020": {
+        "primer_premio_numero_count": "49",
+        "primer_premio_numero_mean": 45504.45,
+        "primer_premio_numero_std": 34011.69,
+        "fecha_min": "2020-02-15 00:00:00",
+        "fecha_max": "2020-12-31 00:00:00"
+      },
+      "2021": {
+        "primer_premio_numero_count": "94",
+        "primer_premio_numero_mean": 45787.11,
+        "primer_premio_numero_std": 30526.35,
+        "fecha_min": "2021-01-06 00:00:00",
+        "fecha_max": "2021-12-30 00:00:00"
+      },
+      "2022": {
+        "primer_premio_numero_count": "95",
+        "primer_premio_numero_mean": 46809.58,
+        "primer_premio_numero_std": 31037.15,
+        "fecha_min": "2022-01-06 00:00:00",
+        "fecha_max": "2022-12-29 00:00:00"
+      },
+      "2023": {
+        "primer_premio_numero_count": "90",
+        "primer_premio_numero_mean": 46753.86,
+        "primer_premio_numero_std": 33380.26,
+        "fecha_min": "2023-01-05 00:00:00",
+        "fecha_max": "2023-12-28 00:00:00"
+      },
+      "2024": {
+        "primer_premio_numero_count": "92",
+        "primer_premio_numero_mean": 44640.71,
+        "primer_premio_numero_std": 31964.24,
+        "fecha_min": "2024-01-04 00:00:00",
+        "fecha_max": "2024-12-26 00:00:00"
+      },
+      "2025": {
+        "primer_premio_numero_count": "66",
+        "primer_premio_numero_mean": 48024.2,
+        "primer_premio_numero_std": 28338.17,
+        "fecha_min": "2025-01-02 00:00:00",
+        "fecha_max": "2025-08-30 00:00:00"
+      }
+    },
+    "analisis_digitos": {
+      "posicion_1": {
+        "frecuencias": {
+          "0": 350,
+          "1": 145,
+          "2": 163,
+          "3": 171,
+          "4": 163,
+          "5": 126,
+          "6": 154,
+          "7": 162,
+          "8": 161,
+          "9": 163
+        },
+        "digito_mas_frecuente": 0,
+        "frecuencia_maxima": 350,
+        "digito_menos_frecuente": 5,
+        "frecuencia_minima": 126,
+        "distribucion_uniforme": 0.356
+      },
+      "posicion_2": {
+        "frecuencias": {
+          "0": 182,
+          "1": 171,
+          "2": 169,
+          "3": 183,
+          "4": 187,
+          "5": 185,
+          "6": 178,
+          "7": 148,
+          "8": 176,
+          "9": 179
+        },
+        "digito_mas_frecuente": 4,
+        "frecuencia_maxima": 187,
+        "digito_menos_frecuente": 7,
+        "frecuencia_minima": 148,
+        "distribucion_uniforme": 0.065
+      },
+      "posicion_3": {
+        "frecuencias": {
+          "0": 182,
+          "1": 181,
+          "2": 175,
+          "3": 167,
+          "4": 166,
+          "5": 175,
+          "6": 160,
+          "7": 162,
+          "8": 182,
+          "9": 208
+        },
+        "digito_mas_frecuente": 9,
+        "frecuencia_maxima": 208,
+        "digito_menos_frecuente": 6,
+        "frecuencia_minima": 160,
+        "distribucion_uniforme": 0.079
+      },
+      "posicion_4": {
+        "frecuencias": {
+          "0": 168,
+          "1": 184,
+          "2": 167,
+          "3": 157,
+          "4": 187,
+          "5": 171,
+          "6": 185,
+          "7": 164,
+          "8": 195,
+          "9": 180
+        },
+        "digito_mas_frecuente": 8,
+        "frecuencia_maxima": 195,
+        "digito_menos_frecuente": 3,
+        "frecuencia_minima": 157,
+        "distribucion_uniforme": 0.069
+      },
+      "posicion_5": {
+        "frecuencias": {
+          "0": 26,
+          "1": 191,
+          "2": 201,
+          "3": 190,
+          "4": 186,
+          "5": 190,
+          "6": 180,
+          "7": 200,
+          "8": 202,
+          "9": 192
+        },
+        "digito_mas_frecuente": 8,
+        "frecuencia_maxima": 202,
+        "digito_menos_frecuente": 0,
+        "frecuencia_minima": 26,
+        "distribucion_uniforme": 0.302
+      }
+    },
+    "patrones_temporales": {
+      "por_mes": {
+        "1": {
+          "primer_premio_numero_count": 142.0,
+          "primer_premio_numero_mean": 42994.43,
+          "primer_premio_numero_std": 29567.93
+        },
+        "2": {
+          "primer_premio_numero_count": 148.0,
+          "primer_premio_numero_mean": 44928.13,
+          "primer_premio_numero_std": 29723.08
+        },
+        "3": {
+          "primer_premio_numero_count": 161.0,
+          "primer_premio_numero_mean": 46742.6,
+          "primer_premio_numero_std": 32610.79
+        },
+        "4": {
+          "primer_premio_numero_count": 151.0,
+          "primer_premio_numero_mean": 46730.36,
+          "primer_premio_numero_std": 29680.11
+        },
+        "5": {
+          "primer_premio_numero_count": 155.0,
+          "primer_premio_numero_mean": 47962.5,
+          "primer_premio_numero_std": 30843.55
+        },
+        "6": {
+          "primer_premio_numero_count": 154.0,
+          "primer_premio_numero_mean": 45229.16,
+          "primer_premio_numero_std": 32210.97
+        },
+        "7": {
+          "primer_premio_numero_count": 155.0,
+          "primer_premio_numero_mean": 42718.54,
+          "primer_premio_numero_std": 30598.8
+        },
+        "8": {
+          "primer_premio_numero_count": 143.0,
+          "primer_premio_numero_mean": 43547.99,
+          "primer_premio_numero_std": 31466.74
+        },
+        "9": {
+          "primer_premio_numero_count": 138.0,
+          "primer_premio_numero_mean": 46069.33,
+          "primer_premio_numero_std": 31611.5
+        },
+        "10": {
+          "primer_premio_numero_count": 146.0,
+          "primer_premio_numero_mean": 45209.21,
+          "primer_premio_numero_std": 29106.57
+        },
+        "11": {
+          "primer_premio_numero_count": 145.0,
+          "primer_premio_numero_mean": 41857.96,
+          "primer_premio_numero_std": 32730.67
+        },
+        "12": {
+          "primer_premio_numero_count": 120.0,
+          "primer_premio_numero_mean": 49334.49,
+          "primer_premio_numero_std": 29836.54
+        }
+      },
+      "por_dia_semana": {
+        "Friday": {
+          "primer_premio_numero_count": 3.0,
+          "primer_premio_numero_mean": 78809.67,
+          "primer_premio_numero_std": 9603.86
+        },
+        "Monday": {
+          "primer_premio_numero_count": 4.0,
+          "primer_premio_numero_mean": 30809.25,
+          "primer_premio_numero_std": 33761.43
+        },
+        "Saturday": {
+          "primer_premio_numero_count": 844.0,
+          "primer_premio_numero_mean": 44051.44,
+          "primer_premio_numero_std": 30704.11
+        },
+        "Sunday": {
+          "primer_premio_numero_count": 9.0,
+          "primer_premio_numero_mean": 47062.44,
+          "primer_premio_numero_std": 26261.5
+        },
+        "Thursday": {
+          "primer_premio_numero_count": 894.0,
+          "primer_premio_numero_mean": 46237.75,
+          "primer_premio_numero_std": 30995.87
+        },
+        "Tuesday": {
+          "primer_premio_numero_count": 2.0,
+          "primer_premio_numero_mean": 72490.0,
+          "primer_premio_numero_std": 575.58
+        },
+        "Wednesday": {
+          "primer_premio_numero_count": 2.0,
+          "primer_premio_numero_mean": 44052.5,
+          "primer_premio_numero_std": 59532.03
+        }
+      },
+      "tendencias_anuales": {
+        "2007": {
+          "primer_premio_numero_count": 100.0,
+          "primer_premio_numero_mean": 50895.9,
+          "primer_premio_numero_std": 32614.57
+        },
+        "2008": {
+          "primer_premio_numero_count": 101.0,
+          "primer_premio_numero_mean": 43008.39,
+          "primer_premio_numero_std": 30746.56
+        },
+        "2009": {
+          "primer_premio_numero_count": 102.0,
+          "primer_premio_numero_mean": 47267.47,
+          "primer_premio_numero_std": 29946.21
+        },
+        "2010": {
+          "primer_premio_numero_count": 101.0,
+          "primer_premio_numero_mean": 45612.53,
+          "primer_premio_numero_std": 30827.5
+        },
+        "2011": {
+          "primer_premio_numero_count": 102.0,
+          "primer_premio_numero_mean": 47199.24,
+          "primer_premio_numero_std": 31547.77
+        },
+        "2012": {
+          "primer_premio_numero_count": 103.0,
+          "primer_premio_numero_mean": 48902.59,
+          "primer_premio_numero_std": 30862.69
+        },
+        "2013": {
+          "primer_premio_numero_count": 102.0,
+          "primer_premio_numero_mean": 45442.84,
+          "primer_premio_numero_std": 30558.71
+        },
+        "2014": {
+          "primer_premio_numero_count": 101.0,
+          "primer_premio_numero_mean": 41115.6,
+          "primer_premio_numero_std": 29386.87
+        },
+        "2015": {
+          "primer_premio_numero_count": 102.0,
+          "primer_premio_numero_mean": 44657.6,
+          "primer_premio_numero_std": 31785.1
+        },
+        "2016": {
+          "primer_premio_numero_count": 100.0,
+          "primer_premio_numero_mean": 41447.3,
+          "primer_premio_numero_std": 30496.46
+        },
+        "2017": {
+          "primer_premio_numero_count": 101.0,
+          "primer_premio_numero_mean": 35353.99,
+          "primer_premio_numero_std": 28227.14
+        },
+        "2018": {
+          "primer_premio_numero_count": 103.0,
+          "primer_premio_numero_mean": 44941.17,
+          "primer_premio_numero_std": 28839.99
+        },
+        "2019": {
+          "primer_premio_numero_count": 54.0,
+          "primer_premio_numero_mean": 49389.96,
+          "primer_premio_numero_std": 31536.87
+        },
+        "2020": {
+          "primer_premio_numero_count": 49.0,
+          "primer_premio_numero_mean": 45504.45,
+          "primer_premio_numero_std": 34011.69
+        },
+        "2021": {
+          "primer_premio_numero_count": 94.0,
+          "primer_premio_numero_mean": 45787.11,
+          "primer_premio_numero_std": 30526.35
+        },
+        "2022": {
+          "primer_premio_numero_count": 95.0,
+          "primer_premio_numero_mean": 46809.58,
+          "primer_premio_numero_std": 31037.15
+        },
+        "2023": {
+          "primer_premio_numero_count": 90.0,
+          "primer_premio_numero_mean": 46753.86,
+          "primer_premio_numero_std": 33380.26
+        },
+        "2024": {
+          "primer_premio_numero_count": 92.0,
+          "primer_premio_numero_mean": 44640.71,
+          "primer_premio_numero_std": 31964.24
+        },
+        "2025": {
+          "primer_premio_numero_count": 66.0,
+          "primer_premio_numero_mean": 48024.2,
+          "primer_premio_numero_std": 28338.17
+        }
+      },
+      "correlacion_ano_premio": -0.012
+    },
+    "numeros_especiales": {
+      "mas_repetidos": {
+        "78663": 2,
+        "75618": 2,
+        "1344": 2,
+        "87176": 2,
+        "22635": 2,
+        "89067": 2,
+        "66912": 2,
+        "46531": 2,
+        "79987": 2,
+        "78042": 2
+      },
+      "total_unicos": 1718,
+      "ejemplos_unicos": [
+        5958,
+        25044,
+        28236,
+        7587,
+        49056,
+        74645,
+        84223,
+        59726,
+        20782,
+        592
+      ],
+      "capicua": [
+        74247,
+        33033,
+        85158,
+        35753,
+        29492,
+        7870,
+        16961,
+        71617,
+        74447,
+        17371,
+        22622,
+        86368,
+        97379,
+        93539,
+        79597,
+        24942,
+        5750,
+        92029,
+        97279
+      ],
+      "todos_iguales": []
+    }
+  }
+}

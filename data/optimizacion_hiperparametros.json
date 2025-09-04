@@ -1,0 +1,281 @@
+{
+  "fecha_optimizacion": "2025-09-03T12:45:28.772228",
+  "mejor_configuracion": {
+    "max_boletos_por_sorteo": 3,
+    "num_digitos": 2,
+    "historial_ventana": 1
+  },
+  "mejor_score": 0.20574389610389615,
+  "todas_configuraciones": [
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 1,
+        "num_digitos": 1,
+        "historial_ventana": 1
+      },
+      "score": 0.19687071695548763,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 1,
+        "num_digitos": 1,
+        "historial_ventana": 10
+      },
+      "score": 0.19836484848484848,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 1,
+        "num_digitos": 1,
+        "historial_ventana": 20
+      },
+      "score": 0.11630782427103954,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 1,
+        "num_digitos": 2,
+        "historial_ventana": 1
+      },
+      "score": -0.30623999999999996,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 1,
+        "num_digitos": 2,
+        "historial_ventana": 10
+      },
+      "score": -0.20707999999999996,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 1,
+        "num_digitos": 2,
+        "historial_ventana": 20
+      },
+      "score": -0.35216,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 1,
+        "num_digitos": 3,
+        "historial_ventana": 1
+      },
+      "score": -0.45840000000000003,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 1,
+        "num_digitos": 3,
+        "historial_ventana": 10
+      },
+      "score": -0.45840000000000003,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 1,
+        "num_digitos": 3,
+        "historial_ventana": 20
+      },
+      "score": -0.5084000000000001,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 2,
+        "num_digitos": 1,
+        "historial_ventana": 1
+      },
+      "score": 0.19834153846153846,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 2,
+        "num_digitos": 1,
+        "historial_ventana": 10
+      },
+      "score": 0.2,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 2,
+        "num_digitos": 1,
+        "historial_ventana": 20
+      },
+      "score": -0.39312291277796985,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 2,
+        "num_digitos": 2,
+        "historial_ventana": 1
+      },
+      "score": -0.3276,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 2,
+        "num_digitos": 2,
+        "historial_ventana": 10
+      },
+      "score": -0.2130133333333333,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 2,
+        "num_digitos": 2,
+        "historial_ventana": 20
+      },
+      "score": -0.2652101587301587,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 2,
+        "num_digitos": 3,
+        "historial_ventana": 1
+      },
+      "score": 0.09988,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 2,
+        "num_digitos": 3,
+        "historial_ventana": 10
+      },
+      "score": -0.45840000000000003,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 2,
+        "num_digitos": 3,
+        "historial_ventana": 20
+      },
+      "score": 0.15000000000000002,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 3,
+        "num_digitos": 1,
+        "historial_ventana": 1
+      },
+      "score": 0.14895407407407407,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 3,
+        "num_digitos": 1,
+        "historial_ventana": 10
+      },
+      "score": -0.24164989375510337,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 3,
+        "num_digitos": 1,
+        "historial_ventana": 20
+      },
+      "score": 0.1,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 3,
+        "num_digitos": 2,
+        "historial_ventana": 1
+      },
+      "score": 0.20574389610389615,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 3,
+        "num_digitos": 2,
+        "historial_ventana": 10
+      },
+      "score": -0.35216,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 3,
+        "num_digitos": 2,
+        "historial_ventana": 20
+      },
+      "score": 0.050130352170352166,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 3,
+        "num_digitos": 3,
+        "historial_ventana": 1
+      },
+      "score": 0.15000000000000002,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 3,
+        "num_digitos": 3,
+        "historial_ventana": 10
+      },
+      "score": -0.38370303030303027,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    },
+    {
+      "configuracion": {
+        "max_boletos_por_sorteo": 3,
+        "num_digitos": 3,
+        "historial_ventana": 20
+      },
+      "score": -0.00012000000000000899,
+      "episodios_entrenamiento": 5,
+      "episodios_validacion": 5
+    }
+  ]
+}

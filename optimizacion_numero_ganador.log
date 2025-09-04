@@ -1,0 +1,27 @@
+2025-09-03 12:50:12,660 - INFO - Cargando datos históricos...
+2025-09-03 12:50:12,683 - INFO - Datos cargados: 1758 registros válidos
+2025-09-03 12:50:12,696 - INFO - Analizando estadísticas de dígitos...
+2025-09-03 12:50:12,696 - INFO - Estadísticas de dígitos calculadas
+2025-09-03 12:50:12,696 - INFO - Iniciando optimización con 1000 trials...
+2025-09-03 12:50:12,704 - INFO - Nuevo mejor número encontrado: 11844 con score: 1045.20
+2025-09-03 12:50:12,706 - INFO - Nuevo mejor número encontrado: 33328 con score: 1068.00
+2025-09-03 12:50:12,708 - INFO - Nuevo mejor número encontrado: 99991 con score: 1105.20
+2025-09-03 12:50:12,712 - INFO - Nuevo mejor número encontrado: 06339 con score: 1252.80
+2025-09-03 12:50:12,807 - INFO - Nuevo mejor número encontrado: 06309 con score: 1266.00
+2025-09-03 12:50:12,971 - INFO - Nuevo mejor número encontrado: 01349 con score: 1280.40
+2025-09-03 12:50:13,084 - INFO - Nuevo mejor número encontrado: 01442 con score: 1290.00
+2025-09-03 12:50:13,142 - INFO - Nuevo mejor número encontrado: 00412 con score: 1299.60
+2025-09-03 12:50:13,247 - INFO - Nuevo mejor número encontrado: 00012 con score: 1318.80
+2025-09-03 12:50:13,374 - INFO - Nuevo mejor número encontrado: 03067 con score: 1320.00
+2025-09-03 12:50:13,486 - INFO - Nuevo mejor número encontrado: 03967 con score: 1351.20
+2025-09-03 12:50:13,932 - INFO - Nuevo mejor número encontrado: 05967 con score: 1353.60
+2025-09-03 12:50:14,600 - INFO - Nuevo mejor número encontrado: 04967 con score: 1356.00
+2025-09-03 12:50:15,555 - INFO - Nuevo mejor número encontrado: 04947 con score: 1358.40
+2025-09-03 12:50:15,831 - INFO - Nuevo mejor número encontrado: 04948 con score: 1360.80
+2025-09-03 13:06:47,607 - WARNING - No se encontró un mejor número durante la optimización
+2025-09-03 13:09:49,292 - ERROR - Error en la ejecución: create_study() got an unexpected keyword argument 'n_jobs'
+2025-09-03 13:20:11,751 - WARNING - No se encontró un mejor número durante la optimización
+2025-09-03 13:30:02,445 - ERROR - Error en la ejecución: 'Series' object has no attribute 'columns'
+2025-09-03 13:33:27,428 - WARNING - No se encontró un mejor número durante la optimización
+2025-09-04 11:44:57,340 - ERROR - Error en la ejecución: list modified during sort
+2025-09-04 11:48:35,934 - ERROR - Error en la ejecución: list modified during sort

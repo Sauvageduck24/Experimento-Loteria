@@ -1,0 +1,33 @@
+{
+  "fecha_analisis": "2025-09-03T10:40:05.208130",
+  "archivo_analizado": "data/datos_loteria_limpios.csv",
+  "configuracion_sistema": {
+    "costo_boleto": 3.0,
+    "capital_inicial": 1000.0,
+    "premios": {
+      "primer_premio": 30000.0,
+      "segundo_premio": 6000.0,
+      "reintegro": 1.0
+    }
+  },
+  "separacion_datos": {
+    "train": 1230,
+    "validacion": 264,
+    "test": 264
+  },
+  "resumen_entrenamiento": {
+    "episodios_entrenamiento": 10,
+    "episodios_validacion": 1,
+    "episodios_test": 10,
+    "roi_promedio_train": -0.11884213029152882,
+    "roi_mejor_train": -0.05611672278338945,
+    "roi_promedio_val": 0.0,
+    "roi_mejor_val": 0.0
+  },
+  "metricas_finales": {
+    "roi_promedio_test": 0.0,
+    "roi_mediana_test": 0.0,
+    "roi_std_test": 0.0,
+    "probabilidad_ganancia": 0.0
+  }
+}
